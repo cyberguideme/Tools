@@ -41,6 +41,7 @@ Cyber Security Tools
 
 * [Netsparker Application Security Scanner](https://www.netsparker.com/) - Application security scanner to automatically find security flaws.
 * [Nikto](https://cirt.net/nikto2) - Noisy but fast black box web server and web application vulnerability scanner.
+* [SeoWebChecker Security Vulnerability Tools](https://seowebchecker.com/security-vulnerability-tools) - Free online security vulnerability testing tools for identifying common website security risks, including API security, SQL injection, XSS, CSRF, IDOR, LFI, XXE, CORS, CSP, JWT, SSL/TLS, DNSSEC, OWASP risk assessment, CVSS calculation, and more.
 * [Arachni](http://www.arachni-scanner.com/) - Scriptable framework for evaluating the security of web applications.
 * [w3af](https://github.com/andresriancho/w3af) - Web application attack and audit framework.
 * [Wapiti](http://wapiti.sourceforge.net/) - Black box web application vulnerability scanner with built-in fuzzer.
